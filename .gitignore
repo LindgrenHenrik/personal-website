@@ -1,2 +1,11 @@
 public
 .hugo_build.lock
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+token.json
+credentials.json
+client_secret*.json
