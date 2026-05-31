@@ -40,23 +40,23 @@ markup:
 #       title: Blog posts
 #       url: /gallery
 #       weight: 2
-    #Dropdown menu
-    # - identifier: dropdown
-    #   title: Example dropdown menu
-    #   name: Dropdown
-    #   weight: 3
-    # - identifier: dropdown1
-    #   title: example dropdown 1
-    #   name: example 1
-    #   url: /#
-    #   parent: dropdown
-    #   weight: 1
-    # - identifier: dropdown2
-    #   title: example dropdown 2
-    #   name: example 2
-    #   url: /#
-    #   parent: dropdown
-    #   weight: 2
+#Dropdown menu
+# - identifier: dropdown
+#   title: Example dropdown menu
+#   name: Dropdown
+#   weight: 3
+# - identifier: dropdown1
+#   title: example dropdown 1
+#   name: example 1
+#   url: /#
+#   parent: dropdown
+#   weight: 1
+# - identifier: dropdown2
+#   title: example dropdown 2
+#   name: example 2
+#   url: /#
+#   parent: dropdown
+#   weight: 2
 
 params:
   title: "Henrik Lindgren"
@@ -136,7 +136,7 @@ params:
     intro: "Hi, my name is"
     title: "Henrik."
     subtitle: "I solve problems."
-    content: "A passionate engineer with a love solving problems and learning. I am currently working as a Software Developer at [Volvo Cars](https://www.linkedin.com/company/volvocars) in Gothenbug, Sweden."
+    content: "A passionate engineer with a love for solving problems and learning. I am currently working as a Lead Software Engineer & Data Infrastructure Architect at [Volvo Cars](https://www.linkedin.com/company/volvocars) in Gothenburg, Sweden."
     image: /images/henrik-rail-car-SF.png
     bottomImage:
       enable: true
@@ -163,42 +163,69 @@ params:
     title: "About Me"
     image: "/images/henrik-cowboy-present.png"
     content: |-
-      I'm a Control Systems Engineer with a passion for developing innovative and efficient solutions. My background in Electrical and Mechanical Engineering, combined with my hands-on experience at Volvo Cars, has equipped me with a strong foundation in control theory, data analysis, and software development.
+      I'm a Software Engineer and Data Infrastructure Architect with a passion for developing innovative and efficient solutions. My background in Electrical and Mechanical Engineering, combined with my experience at Volvo Cars, has equipped me with a strong foundation in software development, data infrastructure, cloud systems, and control theory.
 
-      I thrive on tackling complex challenges, as demonstrated by my work on designing and implementing control strategies for next-generation electric vehicles and developing a fully automated data infrastructure. I'm driven by a desire to optimize systems and improve product quality, and I'm always eager to explore new technologies and methodologies.
+      I thrive on tackling complex challenges — from architecting enterprise-scale edge-to-cloud data platforms and automating fleet-wide vehicle logging systems, to designing control strategies for next-generation electric vehicles. I operate with a high degree of autonomy and I'm driven by a desire to optimize systems, replace legacy tooling, and deliver measurable impact.
 
-      Outside of work, I enjoy diving into personal projects, such as building a home server and creating a Discord image generation bot, which allows me to expand my skills and explore new areas of interest.
+      Outside of work, I enjoy diving into personal projects, such as building and maintaining a home server running dozens of services, and creating Discord bots, which allows me to expand my skills and explore new areas of interest.
     skills:
       enable: true
       title: "Here are a few technologies I've been working with recently:"
       items:
-        - "Docker"
         - "Python"
-        - "Databricks"
-        - "Ansible"
+        - "Docker"
         - "Linux"
-        - "Control engineering"
+        - "Microsoft Azure"
+        - "Ansible"
+        - "Databricks"
+        - "Git"
+        - "C/C++"
+        - "Networking"
+        - "Control Engineering"
 
   # Experience
   experience:
     enable: true
     # title: "Custom Name"
     items:
-      - job: "Senior Software Developer"
+      - job: "Lead Software Engineer & Data Infrastructure Architect"
         company: "Volvo Cars"
         companyUrl: "https://www.linkedin.com/company/volvocars"
-        date: "Aug 2021 - present"
+        date: "Oct 2024 - present"
         featuredLink:
           enable: false
           name: "View the project"
           url: "https://example.com"
         content: |
-          As a Control Systems Engineer at Volvo Cars, I've been instrumental in developing and implementing critical software solutions for next-generation electric vehicles. 
+          Architecting and deploying enterprise-scale software and edge-to-cloud data infrastructure for Volvo Cars' next-generation electric vehicle platforms. Operating with a high degree of autonomy to design vertically integrated systems that accelerate R&D, replace expensive legacy tooling, and drive multi-million SEK savings.
 
-          Key Achievements:
-            - Designed, implemented, tested, and calibrated control strategies for the cooling and heating systems of Volvo and Polestar's latest electric vehicles, now in production.
-            - Developed a fully automated data infrastructure for a large department, utilizing Python scripting for efficient data extraction, creating a metadata website, and automating fault detection, resulting in significant improvements to data accessibility and analysis, and saving hundreds of hours.
-            - Spearheaded the development of a fully automated logging system that competes with established industry equipment, leveraging in-depth knowledge of Volvo car systems to provide superior functionality with automatic log uploads and zero user interaction, potentially saving Volvo millions and accelerating development cycles.
+          Enterprise Edge-Logging Platform (IoT/Telemetry):
+            - Co-founded, architected, and deployed a fleet-wide vehicle logging ecosystem from scratch, replacing expensive external supplier systems and traditional loggers.
+            - Fully automated the provisioning of hundreds of edge devices using custom bare-metal Ubuntu Server autoinstalls, achieving zero-user-interaction logging for test vehicles globally.
+            - Engineered systems to capture, sync, and decode high-frequency vehicle telemetry (CAN, LIN, Automotive Ethernet, XCP, DLT, UDS) 24/7.
+
+          Big Data Infrastructure & Cloud Pipelines:
+            - Revolutionized R&D data accessibility by building automated pipelines that process terabytes of raw vehicle logs, optimizing them into Parquet files and uploading them to Azure data lakes.
+            - Developed master servers and user-friendly front-ends (Grafana, Loki) that enable cross-functional engineering teams to perform large-scale data analysis, directly accelerating root-cause analysis and reducing time-to-market.
+
+      - job: "Software Developer"
+        company: "Volvo Cars"
+        companyUrl: "https://www.linkedin.com/company/volvocars"
+        date: "Aug 2021 - Nov 2024"
+        featuredLink:
+          enable: false
+          name: "View the project"
+          url: "https://example.com"
+        content: |
+          Control Systems Engineering:
+            - Single-handedly designed, implemented, tested, and calibrated the core control strategies for the heating and cooling systems of next-generation electric vehicles.
+            - Deployed robust, highly-optimized code currently running in global production vehicles.
+
+          Data Pipeline Automation:
+            - Designed and implemented a fully automated data infrastructure for the Climate & Thermal Control department.
+            - Developed Python pipelines for efficient data extraction from tests, created a metadata web portal, and automated fault detection in log files.
+            - Significantly improved data accessibility and analysis capabilities, saving the department hundreds of engineering hours and improving overall product quality.
+
       - job: "Thesis Worker"
         company: "Scania"
         companyUrl: "https://www.linkedin.com/company/scania"
@@ -210,15 +237,29 @@ params:
           enable: true
           content: I wrote my thesis at Scania together with my student friend Björn Kleman.
         content: |
-          Conducted master's thesis research at Scania in collaboration with Björn Kleman, focusing on advanced diagnostics for industrial systems.
+          Conducted master's thesis research at Scania in collaboration with Björn Kleman, focusing on fault diagnosis using model-based and AI methods.
 
           Supervisors: Daniel Jung, Erik Frisk, Håkan Warnquist (Scania)
 
           Key Contributions:
             - Evaluated the effectiveness of hybrid data-driven and model-based diagnostic techniques compared to traditional methods.
-            - Developed and implemented a Recurrent Neural Network (RNN) to model system states and sensor equations within an industrial context.
+            - Designed and applied a Recurrent Neural Network (RNN) to model system states and sensor equations within an industrial context.
 
-      - job: "Reseach Engineer"
+      - job: "CDIO Student Project"
+        company: "Volvo Cars"
+        companyUrl: "https://www.linkedin.com/company/volvocars"
+        date: "Aug 2020 - Dec 2020"
+        featuredLink:
+          name: "Project overview"
+          enable: true
+          url: "http://www.isy.liu.se/edu/projekt/tsrt10/2020/volvo/"
+        content: |
+          Designed and modelled a non-linear MIMO MPC and Kalman filter to control throttle and variable valve timing of a Volvo engine. Implemented through d-Space on a real test bench engine.
+
+            - Designed a trajectory linearization function and multiple optimization functions.
+            - Volvo were very happy with the results.
+
+      - job: "Research Engineer"
         company: "Newton Nordic"
         companyUrl: "https://www.linkedin.com/company/newtonnordic"
         date: "Jun 2020 - Oct 2020"
@@ -231,8 +272,8 @@ params:
         content: |
           Selected alongside a top-performing colleague in Control Engineering, we collaborated with Newton Nordic through LINK-SIC to enhance their product's control systems.
 
-          - Succesfully modelled a highly nonlinear 3-axis camera gimbal. System identification, exploring techniques such as Grey box/black box modelling and machine learning.
-          - Researched the possibilities of controlling a camera gimble with the use of a system model instead of the current manual tuning. A proof of concept showing promising results.
+          - Successfully modelled a highly nonlinear 3-axis camera gimbal. System identification, exploring techniques such as grey box/black box modelling and machine learning.
+          - Researched the possibilities of controlling a camera gimbal with the use of a system model instead of the current manual tuning. A proof of concept showing promising results.
 
       # - job: "UI/UX Designer"
       #   company: "Netflix"
@@ -259,16 +300,16 @@ params:
     # title: "Custom Name"
     index: false
     items:
-      - title: "Master of Science in Electrical Engineering"
+      - title: "Master of Science in Electrical Engineering - Mechatronics"
         school:
           name: "Linköping University"
           url: "https://liu.se/"
         date: "2020 - 2021"
         #GPA: "3.8 out of 5.0"
         content: |-
-          Published scientific a paper together with my student friend Björn Kleman and our supervisor Daniel Jung.
+          Published a scientific paper together with my student friend Björn Kleman and our supervisor Daniel Jung.
 
-      - title: "Master of Science in Electrical Engineering"
+      - title: "Master of Science in Electrical Engineering - Semester Abroad"
         school:
           name: "Southampton University"
           url: "https://www.southampton.ac.uk/"
@@ -361,15 +402,19 @@ params:
             url: https://github.com/LindgrenHenrik/discord-ai-bot
 
       - title: Home Server
-        content: My home server build
+        content: Hosting my own domain, henriklindgren.com with HTTPS and authentication. Running Ubuntu Server as the OS with dozens of Docker containers and services including media streaming, home automation, reverse proxy, VPN, monitoring, and more. ZFS for data integrity and redundancy.
         image: /images/server.png
         # featured:
         #   name: Demo V2
         #   link: https://hugo-profile-2.netlify.app
         badges:
           - "Ubuntu Server"
-          - "Nvidia GTX 980"
-          - "Intel 12300"
+          - "Docker"
+          - "ZFS"
+          - "Networking"
+          - "VPN"
+          - "Reverse Proxy"
+          - "Home Assistant"
         links:
           - icon: fab fa-github
             url: https://github.com/LindgrenHenrik/home-server
