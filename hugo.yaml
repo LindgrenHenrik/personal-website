@@ -368,7 +368,7 @@ params:
     # title: "Custom Name"
     items:
       - title: Henriklindgren.com
-        content: My portfolio site hosted in my apartment on my server.
+        content: My self-hosted portfolio site running on a personal Linux server.
         image: /images/henriklindgrencom.png
         # featured:
         #   name: Link
@@ -387,7 +387,7 @@ params:
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
 
       - title: Discord Bot Using Stable Diffusion
-        content: A discord bot that generates images using stable diffusion also hosted on my server in my apartment.
+        content: A self-hosted Discord bot that generates images using Stable Diffusion.
         image: /images/discordbot.png
         # featured:
         #   name: Demo
