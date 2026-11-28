@@ -11,6 +11,10 @@ services:
     #user: "1000:1000"
     networks:
       - npm_proxy
+    deploy:
+      resources:
+        limits:
+          memory: 128M
 
 networks:
   npm_proxy:

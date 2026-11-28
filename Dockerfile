@@ -14,7 +14,7 @@ COPY . .
 RUN hugo
 
 # Stage 2: Serve the site with NGINX
-FROM nginx:1.25-alpine
+FROM nginx:stable-alpine
 
 # Set the NGINX working directory
 WORKDIR /usr/share/nginx/html
